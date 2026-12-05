@@ -50,7 +50,7 @@
 - 🔋 **[BESS_sizing_tool](https://github.com/danieleb1861/BESS_sizing_tool)** - Battery Energy Storage System sizing for Naval Ship Power Systems — Open Access Tool
 - 🚢 **[vessel-trend-manager](https://github.com/danieleb1861/vessel-trend-manager)** - Rust + egui/egui_plot + rusqlite tool for time-series analysis of ship machinery sensor data, with peak-preserving downsampling and data-quality flags to reveal slow drifts before they become alarms
 - 📐 [mathkeel](https://github.com/danieleb1861/mathkeel) - A tool to track changes to documented mathematical results and their implementation in code repositories.
-- 📃 [docgen](https://github.com/danieleb1861/chief_engineer) - LLM orchestration framework and knowledge base for automated document generation tailored to maritime professionals.
+- 📃 [docgen](https://github.com/danieleb1861/chief_engineer) - LLM orchestration framework and knowledge base management tool for automated document generation tailored to maritime professionals.
 
 </div>
 
